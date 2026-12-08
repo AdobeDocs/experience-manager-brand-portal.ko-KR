@@ -27,11 +27,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e48edcb1ed5d76686794f7a7ed6389c7f4ab1ed3
 workflow-type: tm+mt
-source-wordcount: 1363
+source-wordcount: '1363'
 ht-degree: 9%
-
 ---
-
 # 사용자 정의 검색 패싯 사용 {#use-custom-search-facets}
 
 관리자는 [!UICONTROL 필터] 패널에 검색 술어를 추가하여 검색을 사용자 정의하고 검색 기능을 다양하게 만들 수 있습니다.
